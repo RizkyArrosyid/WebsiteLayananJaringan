@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TJKT Smart Network - Solusi Perusahaan Teknologi Jaringan Komputer, Instalasi LAN, Fiber Optik, Router, CCTV & Maintenance Enterprise di Indonesia.">
+    <title>TJKT Smart Network | Enterprise IT Network Solutions</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons 6.7.2 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Tech Grid Pattern -->
+    <div class="tech-grid-bg"></div>
+
+    <!-- ================= 1. NAVBAR ================= -->
+    <header class="navbar-container">
+        <nav class="navbar container">
+            <a href="#beranda" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">TJKT <span class="accent-text">Smart Network</span></span>
+                    <span class="brand-sub">Enterprise Infrastructure</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#layanan" class="nav-link">Layanan</a></li>
+                <li><a href="#keunggulan" class="nav-link">Keunggulan</a></li>
+                <li><a href="#alur" class="nav-link">Alur Kerja</a></li>
+                <li><a href="#galeri" class="nav-link">Galeri</a></li>
+                <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="#kontak" class="btn-nav glow-btn">
+                    <i class="fa-solid fa-headset"></i> Konsultasi Gratis
+                </a>
+            </div>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ================= 2. HERO SECTION ================= -->
+    <section class="hero-section" id="beranda">
+        <!-- Interactive Node Canvas -->
+        <canvas id="heroCanvas"></canvas>
+
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+
+        <div class="container hero-wrapper">
+            <div class="hero-content reveal fade-up">
+                <div class="badge-tag">
+                    <span class="pulse-dot"></span>
+                    <i class="fa-solid fa-bolt-lightning"></i> Solusi Infrastruktur IT & Jaringan Terdepan 2026
+                </div>
+
+                <h1 class="hero-title">
+                    Bangun Jaringan Komputer <br>
+                    <span class="gradient-text">Cepat, Aman & Ultra Handal</span>
+                </h1>
+
+                <p class="hero-description">
+                    TJKT Smart Network menyediakan layanan perencanaan, instalasi LAN, konfigurasi Router
+                    Mikrotik/Cisco, penyambungan Fiber Optik, hingga sistem keamanan CCTV untuk mentransformasi
+                    infrastruktur digital bisnis dan perusahaan Anda.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#kontak" class="btn-primary glow-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Hubungi Kami
+                    </a>
+                    <a href="#layanan" class="btn-secondary glass-btn">
+                        <i class="fa-solid fa-layer-group"></i> Lihat Layanan
+                    </a>
+                </div>
+
+                <!-- Hero Trust Indicator Cards -->
+                <div class="hero-highlights">
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Garansi Resmi 100%</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-user-gear"></i>
+                        <span>Teknisi Bersertifikasi</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>SLA Support 24/7</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal fade-left">
+                <div class="image-glass-frame">
+                    <img src="images/hero.png" alt="Infrastruktur Jaringan TJKT Smart Network" class="hero-img">
+                    <div class="glass-badge badge-top">
+                        <i class="fa-solid fa-server"></i>
+                        <div>
+                            <strong>99.9% Uptime</strong>
+                            <span>Network Reliability</span>
+                        </div>
+                    </div>
+                    <div class="glass-badge badge-bottom">
+                        <i class="fa-solid fa-wifi"></i>
+                        <div>
+                            <strong>Wi-Fi 6 Ready</strong>
+                            <span>High Speed Connection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. STATISTIK SECTION ================= -->
+    <section class="statistik-section">
+        <div class="container">
+            <div class="stat-grid reveal fade-up">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h2 class="stat-number" data-target="100" data-suffix="+">0+</h2>
+                        <p class="stat-label">Proyek Selesai</p>
+                    </div>
+                </div>
+
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h2 class="stat-number" data-target="50" data-suffix="+">0+</h2>
+                        <p class="stat-label">Klien Terpercaya</p>
+                    </div>
+                </div>
+
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h2 class="stat-number" data-target="24" data-suffix="/7">0/7</h2>
+                        <p class="stat-label">Support Teknis</p>
+                    </div>
+                </div>
+
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-face-smile"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h2 class="stat-number" data-target="99" data-suffix="%">0%</h2>
+                        <p class="stat-label">Kepuasan Klien</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 4. TENTANG KAMI ================= -->
+    <section class="tentang-section" id="tentang">
+        <div class="container">
+            <div class="tentang-grid">
+                <div class="tentang-image-col reveal fade-right">
+                    <div class="image-glass-frame">
+                        <img src="images/about.png" alt="Tim Teknisi TJKT Smart Network" class="tentang-img">
+                        <div class="experience-floating-box">
+                            <span class="exp-number">10+</span>
+                            <span class="exp-text">Tahun Pengalaman Kolektif IT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tentang-content-col reveal fade-left">
+                    <div class="section-header align-left">
+                        <span class="section-subtitle">TENTANG KAMI</span>
+                        <h2 class="section-title">Mitra Integrator Jaringan & IT <span
+                                class="gradient-text">Terpercaya</span></h2>
+                    </div>
+
+                    <p class="tentang-desc">
+                        <strong>TJKT Smart Network</strong> adalah penyedia solusi jaringan komputer komprehensif yang
+                        berfokus pada efisiensi, keamanan, dan skalabilitas tinggi. Dikembangkan oleh praktisi &
+                        profesional Teknik Jaringan Komputer dan Telekomunikasi (TJKT), kami merancang infrastruktur
+                        digital dari skala UKM hingga perusahaan perkantoran modern.
+                    </p>
+
+                    <div class="about-feature-list">
+                        <div class="about-feature-item">
+                            <div class="af-icon"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h4>Standar Pengkabelan Industri</h4>
+                                <p>Penggunaan kabel berkualitas tinggi Cat6/Cat7 & Fiber Optik dengan manajemen kabel
+                                    yang rapi dan terlabel.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-feature-item">
+                            <div class="af-icon"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h4>Keamanan & Firewall Hardening</h4>
+                                <p>Perlindungan jaringan dari ancaman luar, pembagian bandwidth presisi, serta VPN aman
+                                    antarcabang.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-feature-item">
+                            <div class="af-icon"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h4>Monitoring & Pemeliharaan Berkala</h4>
+                                <p>Dukungan teknis berkala dan penanganan gangguan dengan waktu respon cepat untuk
+                                    menjamin 0% downtime.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 5. LAYANAN ================= -->
+    <section class="layanan-section" id="layanan">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">LAYANAN UTAMA</span>
+                <h2 class="section-title">Solusi Jaringan Komputer <span class="gradient-text">Lengkap</span></h2>
+                <p class="section-desc">Pilih layanan yang sesuai dengan kebutuhan infrastruktur teknologi informasi
+                    gedung atau kantor Anda.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card reveal fade-up" data-delay="100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3>Instalasi Jaringan LAN</h3>
+                    <p>Instalasi kabel LAN terstruktur Cat6/Cat7, patch panel, switch hub, dan testing koneksi ruang
+                        kantor & gedung.</p>
+                    <button class="btn-detail-service" data-service="lan">
+                        Selengkapnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card glass-card reveal fade-up" data-delay="200">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-router"></i>
+                    </div>
+                    <h3>Konfigurasi Router</h3>
+                    <p>Setup router Mikrotik & Cisco, pembagian Bandwidth Management, Firewall, VPN Private, Hotspot
+                        Billing & VLAN.</p>
+                    <button class="btn-detail-service" data-service="router">
+                        Selengkapnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card glass-card reveal fade-up" data-delay="300">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3>Instalasi CCTV Security</h3>
+                    <p>Pemasangan IP Camera Ultra HD, NVR Storage, dan setup remote monitoring online melalui smartphone
+                        24/7.</p>
+                    <button class="btn-detail-service" data-service="cctv">
+                        Selengkapnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card glass-card reveal fade-up" data-delay="400">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-bolt-lightning"></i>
+                    </div>
+                    <h3>Fiber Optik (FO)</h3>
+                    <p>Penyambungan (splicing) kabel Fiber Optik core presisi tinggi, OTDR testing, serta instalasi
+                        backhaul antargedung.</p>
+                    <button class="btn-detail-service" data-service="fiber">
+                        Selengkapnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card glass-card reveal fade-up" data-delay="500">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3>Wireless Network & Wi-Fi</h3>
+                    <p>Pemasangan Enterprise Access Point (UniFi, Ruijie, Aruba), Seamless Roaming, dan analisis
+                        jangkauan sinyal.</p>
+                    <button class="btn-detail-service" data-service="wireless">
+                        Selengkapnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card glass-card reveal fade-up" data-delay="600">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Maintenance Jaringan</h3>
+                    <p>Pemeliharaan rutin berkala, audit keamanan, backup sistem otomatis, dan dukungan teknis tanggap
+                        darurat.</p>
+                    <button class="btn-detail-service" data-service="maintenance">
+                        Selengkapnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. MENGAPA MEMILIH KAMI ================= -->
+    <section class="keunggulan-section" id="keunggulan">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">KEUNGGULAN KAMI</span>
+                <h2 class="section-title">Mengapa Memilih <span class="gradient-text">TJKT Smart Network?</span></h2>
+                <p class="section-desc">Komitmen penuh untuk menghadirkan kualitas pengerjaan terbaik dan hasil yang
+                    tahan lama.</p>
+            </div>
+
+            <div class="keunggulan-grid">
+                <div class="keunggulan-card glass-card reveal fade-up">
+                    <div class="kq-icon"><i class="fa-solid fa-user-check"></i></div>
+                    <h3>Teknisi Profesional</h3>
+                    <p>Dikerjakan oleh teknisi ahli berpengalaman di bidang TJKT dan telah menangani ratusan titik
+                        jaringan.</p>
+                </div>
+
+                <div class="keunggulan-card glass-card reveal fade-up">
+                    <div class="kq-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Respon Cepat 24/7</h3>
+                    <p>Tim support siaga menanggapi permintaan konsultasi maupun kendala jaringan dengan Service Level
+                        Agreement tinggi.</p>
+                </div>
+
+                <div class="keunggulan-card glass-card reveal fade-up">
+                    <div class="kq-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Harga Terjangkau</h3>
+                    <p>Penawaran fleksibel dan transparan sesuai anggaran perusahaan tanpa mengurangi mutu material &
+                        perangkat.</p>
+                </div>
+
+                <div class="keunggulan-card glass-card reveal fade-up">
+                    <div class="kq-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>Garansi Pekerjaan</h3>
+                    <p>Perlindungan garansi resmi untuk hasil instalasi pengkabelan maupun konfigurasi lunak selama masa
+                        garansi.</p>
+                </div>
+
+                <div class="keunggulan-card glass-card reveal fade-up">
+                    <div class="kq-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Teknologi Terbaru</h3>
+                    <p>Mengadopsi perangkat jaringan generasi mutakhir (Wi-Fi 6, Cat7, Gigabit Router) untuk kecepatan
+                        maksimal.</p>
+                </div>
+
+                <div class="keunggulan-card glass-card reveal fade-up">
+                    <div class="kq-icon"><i class="fa-solid fa-thumbs-up"></i></div>
+                    <h3>Pelayanan Terbaik</h3>
+                    <p>Pendampingan mulai dari konsultasi awal, survey lokasi, hingga testing & training penggunaan
+                        untuk pengguna.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 7. ALUR PENGERJAAN ================= -->
+    <section class="alur-section" id="alur">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">METODOLOGI KERJA</span>
+                <h2 class="section-title">Alur Pengerjaan <span class="gradient-text">Profesional</span></h2>
+                <p class="section-desc">Tahapan terstruktur untuk memastikan proyek berjalan sesuai tenggat waktu dan
+                    standar mutu.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content glass-card">
+                        <div class="t-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Konsultasi Kebutuhan</h3>
+                        <p>Mendiskusikan skala jaringan, jumlah perangkat, dan tujuan bisnis Anda untuk formulasi awal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content glass-card">
+                        <div class="t-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                        <h3>Survey Lokasi</h3>
+                        <p>Pemeriksaan denah gedung, pengukuran jarak pengkabelan, dan analisis potensi hambatan sinyal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content glass-card">
+                        <div class="t-icon"><i class="fa-solid fa-sitemap"></i></div>
+                        <h3>Perencanaan Topologi</h3>
+                        <p>Desain arsitektur topologi jaringan, pemilihan spesifikasi alat, serta penyusunan Rencana
+                            Anggaran Biaya (RAB).</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content glass-card">
+                        <div class="t-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>Instalasi & Pengkabelan</h3>
+                        <p>Proses penarikan kabel, crimping, mounting server rack, pemasangan AP/CCTV, serta konfigurasi
+                            router.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-number">05</div>
+                    <div class="timeline-content glass-card">
+                        <div class="t-icon"><i class="fa-solid fa-vial"></i></div>
+                        <h3>Pengujian & Quality Control</h3>
+                        <p>Fluke cable testing, stress test bandwidth, uji beban Wi-Fi, serta pemeriksaan keamanan port.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-number">06</div>
+                    <div class="timeline-content glass-card">
+                        <div class="t-icon"><i class="fa-solid fa-handshake"></i></div>
+                        <h3>Serah Terima & Maintenance</h3>
+                        <p>Penyerahan dokumentasi topologi lengkap, pelatihan admin internal, dan aktivasi garansi
+                            maintenance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 8. GALERI ================= -->
+    <section class="galeri-section" id="galeri">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">PORTOFOLIO</span>
+                <h2 class="section-title">Galeri Proyek <span class="gradient-text">Terbaru</span></h2>
+                <p class="section-desc">Dokumentasi hasil pekerjaan instalasi dan integrasi jaringan oleh tim TJKT Smart
+                    Network.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item glass-card reveal fade-up">
+                    <img src="images/gallery-1.png" alt="Instalasi Rack Server Enterprise">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Server Room</span>
+                            <h4>Pemasangan Rack Server & Patch Panel</h4>
+                            <p>Instalasi 42U Server Rack kantor korporat Surakarta.</p>
+                        </div>
+                        <div class="gallery-zoom-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card reveal fade-up">
+                    <img src="images/gallery-2.png" alt="Splicing Fiber Optik High Precision">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Fiber Optik</span>
+                            <h4>Splicing Core Fiber Optik High-Speed</h4>
+                            <p>Penyambungan jaringan FO antar gedung institusi.</p>
+                        </div>
+                        <div class="gallery-zoom-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card reveal fade-up">
+                    <img src="images/gallery-3.png" alt="Setup Monitoring IP Camera CCTV">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">CCTV Security</span>
+                            <h4>Control Room & IP Camera Monitoring</h4>
+                            <p>Integrasi 32 titik IP Camera 4K dengan NVR Central.</p>
+                        </div>
+                        <div class="gallery-zoom-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item glass-card reveal fade-up">
+                    <img src="images/gallery-4.png" alt="Instalasi Enterprise Wireless Access Point">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span class="gallery-tag">Wi-Fi 6</span>
+                            <h4>Enterprise Access Point Installation</h4>
+                            <p>Setup High-Density Wireless Roaming di perkantoran.</p>
+                        </div>
+                        <div class="gallery-zoom-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 9. TESTIMONI ================= -->
+    <section class="testimoni-section" id="testimoni">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">TESTIMONI KLIEN</span>
+                <h2 class="section-title">Apa Kata <span class="gradient-text">Pelanggan Kami?</span></h2>
+                <p class="section-desc">Pengalaman nyata dari perusahaan dan lembaga yang telah mempercayakan jaringan
+                    IT mereka kepada kami.</p>
+            </div>
+
+            <div class="testimonial-slider-wrapper reveal fade-up">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="quote">
+                                "TJKT Smart Network berhasil menyelesaikan instalasi LAN dan Mikrotik 3 lantai gedung
+                                kantor kami dalam waktu 2 hari saja. Pengkabelannya sangat rapi dan internet stabil
+                                tanpa hambatan!"
+                            </p>
+                            <div class="client-profile">
+                                <div class="avatar-box">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                </div>
+                                <div class="client-details">
+                                    <h4>Budi Santoso</h4>
+                                    <span>IT Manager - PT Sinar Teknologi</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="quote">
+                                "Pemasangan Fiber Optik dan Access Point Wi-Fi 6 di sekolah kami sangat memuaskan.
+                                Sinyal menjangkau seluruh laboratorium dan kelas dengan lancar. Teknisi sangat
+                                komunikatif!"
+                            </p>
+                            <div class="client-profile">
+                                <div class="avatar-box">
+                                    <i class="fa-solid fa-user-graduate"></i>
+                                </div>
+                                <div class="client-details">
+                                    <h4>Drs. Ahmad Dahlan</h4>
+                                    <span>Kepala Lab Komputer Sekolah</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="quote">
+                                "Sistem CCTV IP Camera dan Monitoring yang dipasang sangat responsif. Aplikasi ponselnya
+                                jernih dan mudah dipakai. Garansi serta layanan purna jualnya jempolan!"
+                            </p>
+                            <div class="client-profile">
+                                <div class="avatar-box">
+                                    <i class="fa-solid fa-user-large"></i>
+                                </div>
+                                <div class="client-details">
+                                    <h4>Rina Wulandari</h4>
+                                    <span>Owner - Cafe & Coworking Space</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="slider-btn" id="prevTestimonial" aria-label="Previous Testimonial"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="slider-btn" id="nextTestimonial" aria-label="Next Testimonial"><i
+                            class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 10. FAQ ================= -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Pertanyaan Sering <span class="gradient-text">Diajukan</span></h2>
+                <p class="section-desc">Jawaban lengkap atas pertanyaan yang sering diajukan calon pelanggan kami.</p>
+            </div>
+
+            <div class="faq-wrapper reveal fade-up">
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Berapa lama proses instalasi jaringan kantor?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Lama pengerjaan tergantung pada skala gedung dan jumlah titik drop cable. Untuk skala
+                            kecil-menengah (10–30 titik), instalasi biasanya selesai dalam 1–2 hari kerja setelah survey
+                            lokasi.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Apakah ada survey lokasi sebelum pengerjaan?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Ya, kami menyediakan layanan survey lokasi untuk mengukur jarak, menganalisis struktur fisik
+                            gedung, serta memberikan rancangan topologi dan perkiraan biaya yang akurat.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Perangkat merk apa saja yang dapat dikonfigurasi?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Kami berpengalaman menangani berbagai merk standar industri seperti Mikrotik, Cisco, Ruijie,
+                            Ubiquiti UniFi, TP-Link, Hikvision, Dahua, serta perangkat Fiber Optik pilihan.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Bagaimana ketentuan garansi pengerjaan?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Kami memberikan garansi fisik instalasi kabel selama 1 tahun dan garansi konfigurasi sistem
+                            selama 3 bulan. Jika terjadi masalah kendala teknis, tim kami siap memperbaikinya tanpa
+                            biaya tambahan.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Apakah melayani pekerjaan di luar kota Surakarta?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Ya, TJKT Smart Network melayani proyek instalasi dan konsultasi jaringan di seluruh wilayah
+                            Soloraya, Jawa Tengah, dan wilayah Indonesia lainnya sesuai kesepakatan.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 11. CALL TO ACTION ================= -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box glass-card reveal fade-up">
+                <div class="cta-glow"></div>
+                <div class="cta-content">
+                    <span class="badge-tag"><i class="fa-solid fa-rocket"></i> SIAP OPTIMALKAN JARINGAN ANDA?</span>
+                    <h2>Siap Membangun Jaringan Komputer Modern & Stabil Hari Ini?</h2>
+                    <p>Hubungi tim spesialis TJKT Smart Network sekarang untuk konsultasi gratis dan penawaran harga
+                        terbaik sesuai skala kebutuhan bisnis Anda.</p>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/6288985427956?text=Halo%20TJKT%20Smart%20Network,%20saya%20ingin%20konsultasi%20instalasi%20jaringan"
+                            target="_blank" class="btn-primary glow-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Hubungi via WhatsApp
+                        </a>
+                        <a href="tel:+6288985427956" class="btn-secondary glass-btn">
+                            <i class="fa-solid fa-phone"></i> Telepon Langsung
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 12. KONTAK & MAPS ================= -->
+    <section class="kontak-section" id="kontak">
+        <div class="container">
+            <div class="section-header reveal fade-up">
+                <span class="section-subtitle">HUBUNGI KAMI</span>
+                <h2 class="section-title">Informasi & <span class="gradient-text">Lokasi Kami</span></h2>
+                <p class="section-desc">Jangan ragu untuk menghubungi kami melalui saluran komunikasi terlampir atau
+                    datang langsung ke kantor operasional kami.</p>
+            </div>
+
+            <div class="kontak-grid">
+                <!-- Kontak Cards -->
+                <div class="kontak-cards reveal fade-right">
+                    <div class="contact-card glass-card">
+                        <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Resmi</h4>
+                            <a href="mailto:arrosyidrizky3@gmail.com">arrosyidrizky3@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card glass-card">
+                        <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Telepon / SMS</h4>
+                            <a href="tel:+6288985427956">088985427956</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card glass-card">
+                        <div class="c-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp Online</h4>
+                            <a href="https://wa.me/6288985427956" target="_blank">Chat Via WhatsApp (Fast Response)</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card glass-card">
+                        <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Lokasi Operasional</h4>
+                            <a href="https://maps.google.com/?q=Surakarta,Jawa+Tengah" target="_blank">Surakarta, Jawa
+                                Tengah, Indonesia</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps Frame -->
+                <div class="kontak-map reveal fade-left">
+                    <div class="map-glass-wrapper glass-card">
+                        <iframe src="https://www.google.com/maps?q=Surakarta,Jawa+Tengah&output=embed" width="100%"
+                            height="380" style="border:0;" loading="lazy" allowfullscreen
+                            title="Lokasi TJKT Smart Network"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 13. FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="#beranda" class="logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="brand-name">TJKT <span class="accent-text">Smart Network</span></span>
+                        </div>
+                    </a>
+                    <p class="footer-text">
+                        Penyedia layanan integrasi jaringan komputer, instalasi LAN, konfigurasi router, fiber optik,
+                        CCTV security, dan pemeliharaan IT tepercaya untuk sektor korporasi dan pendidikan.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigasi Cepat</h4>
+                    <ul class="footer-menu">
+                        <li><a href="#beranda"><i class="fa-solid fa-angle-right"></i> Beranda</a></li>
+                        <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Tentang Kami</a></li>
+                        <li><a href="#layanan"><i class="fa-solid fa-angle-right"></i> Layanan Utama</a></li>
+                        <li><a href="#keunggulan"><i class="fa-solid fa-angle-right"></i> Keunggulan</a></li>
+                        <li><a href="#alur"><i class="fa-solid fa-angle-right"></i> Alur Kerja</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Layanan IT</h4>
+                    <ul class="footer-menu">
+                        <li><a href="#layanan"><i class="fa-solid fa-angle-right"></i> Instalasi LAN</a></li>
+                        <li><a href="#layanan"><i class="fa-solid fa-angle-right"></i> Konfigurasi Mikrotik/Cisco</a>
+                        </li>
+                        <li><a href="#layanan"><i class="fa-solid fa-angle-right"></i> Fiber Optik Splicing</a></li>
+                        <li><a href="#layanan"><i class="fa-solid fa-angle-right"></i> IP Camera CCTV</a></li>
+                        <li><a href="#layanan"><i class="fa-solid fa-angle-right"></i> Enterprise Wi-Fi 6</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Kontak Kami</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> Surakarta, Jawa Tengah</li>
+                        <li><i class="fa-solid fa-phone"></i> 088985427956</li>
+                        <li><i class="fa-solid fa-envelope"></i> arrosyidrizky3@gmail.com</li>
+                        <li><i class="fa-solid fa-clock"></i> Senin - Sabtu: 08:00 - 17:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TJKT Smart Network. All Rights Reserved.</p>
+                <p>Dikembangkan oleh <strong>XI TJKT A — Rizky & Ilyas</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <a href="https://wa.me/6288985427956?text=Halo%20TJKT%20Smart%20Network,%20saya%20ingin%20tanya%20layanan%20jaringan"
+        class="floating-wa" target="_blank" aria-label="Chat WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat WhatsApp</span>
+    </a>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal Detail Layanan -->
+    <div class="modal-overlay" id="serviceModal">
+        <div class="modal-card glass-card">
+            <button class="close-modal" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div id="modalBody">
+                <!-- Content loaded dynamically via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal Galeri -->
+    <div class="modal-overlay" id="lightboxModal">
+        <div class="lightbox-card glass-card">
+            <button class="close-modal" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+            <img id="lightboxImg" src="" alt="Zoomed Project Image">
+            <div id="lightboxCaption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
